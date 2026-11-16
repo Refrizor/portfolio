@@ -15,7 +15,7 @@ function Footer() {
                 <div className="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-4">
                     <div>
                         <p className="eyebrow mb-2">Let’s connect</p>
-                        <h2 className="h3 mb-2">Have something in mind?</h2>
+                        <h2 className="h3 mb-2">Want to talk code, projects, or opportunities?</h2>
                         <a className="footer-email" href="mailto:devin@inferris.com">devin@inferris.com <span aria-hidden="true">↗</span></a>
                     </div>
                     <div className="d-flex flex-wrap gap-3">

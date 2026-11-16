@@ -26,7 +26,9 @@ const bio = [
     `Since 2024, I found a strong interest in API development and schema modeling. Building reliable [Express.js](https://expressjs.com) applications with safe boundaries
     and proper validation.`,
 
-    `On June 29, 2026, I happily completed the IBM Full Stack Software Developer program and received a professional certificate.`
+    `On June 29, 2026, I happily completed the IBM Full Stack Software Developer program and received a professional certificate.`,
+
+    `Outside of programming, I love science—especially cosmology and physics—and I’m fascinated by psychology, creative writing, and how people think. I’m just beginning to explore game development, drawn to the way interactive worlds bring systems and stories to life. I care about social impact, especially human and civil rights. And there’s usually coffee nearby.`
 ].map(paragraph => paragraph.trim()).join("\n\n");
 
 function AboutPreviewSection() {
@@ -43,16 +45,13 @@ function AboutPreviewSection() {
                         <div className="about-sidebar">
                             <h3 className="h5">What’s next</h3>
                             <ul>
-                                <li>Open-source Inferris applications, including the API</li>
+                                <li>Open-source other Inferris applications</li>
                                 <li>Ship Pulsacod’s uptime and session tracking systems</li>
                                 <li>Strengthen my foundation in C++ and algorithms</li>
                             </ul>
                             <h3 className="h5 mt-4">Long-term goals</h3>
                             <ul>
-                                <li>Learn Java’s Spring framework</li>
-                                <li>Grow more experience in Unreal Engine’s API</li>
-                                <li>Consider an Associate Degree in software engineering/CompSci.</li>
-
+                                <li>Consider an Associate Degree in software engineering/CompSci</li>
                             </ul>
                         </div>
                     </aside>
