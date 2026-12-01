@@ -1,81 +1,79 @@
+import {Link} from "react-router-dom";
 import {Certificates, ProfessionalCertificates} from "./Certificates.tsx";
 import Markdown from "../../components/Markdown.tsx";
 
 const bio = [
-    `I first jumped into the world of programming after *Minecraft* released.
-        Fiddling with Bukkit and later Spigot/Paper plugins, I became familiar with the Java programming language.
-    `,
+    `I got into programming after *Minecraft* released. Tinkering with Bukkit and later
+    Spigot/Paper plugins was how I learned Java. I wanted to understand how the games
+    and communities I spent time in actually worked.`,
 
-    `Later, I volunteered at *DiamondFire*, an EdTech platform that teaches coding through an interactive
-        toolchain. Discovering my passion there, I spent several years scaling into diverse responsibilities. I handled
-        everything from frontend theme development and technical support to platform administration—including
-        configuring secure user access controls, mitigating spam, hosting cross-platform events, and maintaining
-        extensive internal handbooks.`,
+    `I later volunteered at *DiamondFire*, an EdTech platform that teaches coding through
+    an interactive toolchain. Over several years, I worked on frontend themes, technical
+    support, and platform administration. That also meant configuring user access,
+    dealing with spam, hosting cross-platform events, and writing internal handbooks.`,
 
-    `In 2023-2024, I spent time in pharmaceutical logistics at MD Logistics, coordinating
-        cold-chain operations, working with warehouse automation systems like AGV pickers, and deploying to Foreign-Trade Zones (FTZ).
-    In parallel, I was learning asynchronous programming in Java, experimenting with Redis caching and Pub/Sub, and growing expertise
-        in Linux sysadmin work, networking, web server configuration (nginx), and deploying applications on Virtual Private Servers (VPS) and dedicated machines.
-    `,
+    `In 2023–2024, I worked in pharmaceutical logistics at MD Logistics. My work involved
+    cold-chain operations, warehouse automation such as AGV pickers, and deployments to
+    Foreign-Trade Zones. Outside work, I was learning asynchronous Java, experimenting
+    with Redis caching and Pub/Sub, and getting comfortable with Linux, networking,
+    nginx, VPS hosting, and dedicated servers.`,
 
-    `After stepping away from logistics to commit to my passion for software engineering, I enrolled into the
-        IBM Full Stack Software Developer Professional Certificate program to formalize my technical skills and
-        deepen my knowledge of modern web architecture. Since then, this has strengthened my experience in
-    JavaScript and Python, architecture design, testing, and CI/CD; and frameworks and libraries like Express, React, Django, and Flask; and with technology and tooling like Docker, Kubernetes, and more.`,
+    `I stepped away from logistics to focus on software engineering and enrolled in IBM’s
+    Full Stack Software Developer program. It gave me time to work more systematically
+    with JavaScript, Python, testing, CI/CD, and web architecture, using tools such as
+    Express, React, Django, Flask, Docker, and Kubernetes. I completed the program on
+    June 29, 2026.`,
 
-    `Since 2024, I found a strong interest in API development and schema modeling. Building reliable [Express.js](https://expressjs.com) applications with safe boundaries
-    and proper validation.`,
+    `Since 2024, API development and schema modeling have become a particular interest.
+    I enjoy working out the shape of the data and building [Express.js](https://expressjs.com)
+    applications with validation and clear boundaries. That’s a large part of what keeps
+    me working on Inferris.`,
 
-    `On June 29, 2026, I happily completed the IBM Full Stack Software Developer program and received a professional certificate.`,
-
-    `Outside of programming, I love science—especially cosmology and physics—and I’m fascinated by psychology, creative writing, and how people think. I’m just beginning to explore game development, drawn to the way interactive worlds bring systems and stories to life. I care about social impact, especially human and civil rights. And there’s usually coffee nearby.`
+    `Outside programming, I love science, especially cosmology and physics. I’m fascinated
+    by psychology, creative writing, and how people think. Game development is something
+    I’m only beginning to explore; I’m drawn to the way interactive worlds bring systems
+    and stories together. Human and civil rights matter to me. And there’s usually coffee nearby.`
 ].map(paragraph => paragraph.trim()).join("\n\n");
 
-function AboutPreviewSection() {
+function AboutPreviewSection({full = false}: {full?: boolean}) {
     return (
-        <section id="about" className="content-section about-section">
-            <div className="container">
-                <div className="section-heading mb-4 mb-lg-5">
-                    <p className="eyebrow mb-2">The person behind the projects</p>
-                    <h2>About me</h2>
+        <section id="about" className={`about-section${full ? " about-section--full" : ""}`} aria-labelledby="about-title">
+            {full ? <h1 id="about-title">A little more about me</h1> : <h2 id="about-title">How I got here</h2>}
+            {full ? <Markdown className="about-copy">{bio}</Markdown> : (
+                <div className="about-copy">
+                    <p>Minecraft was my way into programming. Tinkering with Bukkit and
+                        Spigot/Paper plugins led me to Java, and then to the systems behind
+                        the games and communities I cared about.</p>
+                    <p>I spent several years volunteering at DiamondFire, working on everything
+                        from frontend themes and technical support to platform administration.
+                        Later, I worked in pharmaceutical logistics while learning about
+                        asynchronous Java, Redis, Linux, and running applications on servers.</p>
+                    <p>I eventually stepped away from logistics to focus on software engineering.
+                        In June 2026, I completed IBM’s Full Stack Software Developer program.
+                        API development and data modeling are where I’ve found my footing.</p>
+                    <p>Outside of code: cosmology, physics, psychology, creative writing,
+                        and usually coffee. I’m starting to explore game development, too—
+                        I like the idea of bringing systems and stories together.</p>
+                    <Link to="/about">More about my background <span aria-hidden="true">→</span></Link>
                 </div>
-                <div className="row g-4 g-lg-5">
-                    <Markdown className="col-lg-8 about-copy">{bio}</Markdown>
-                    <aside className="col-lg-4">
-                        <div className="about-sidebar">
-                            <h3 className="h5">What’s next</h3>
-                            <ul>
-                                <li>Open-source other Inferris applications</li>
-                                <li>Ship Pulsacod’s uptime and session tracking systems</li>
-                                <li>Strengthen my foundation in C++ and algorithms</li>
-                            </ul>
-                            <h3 className="h5 mt-4">Long-term goals</h3>
-                            <ul>
-                                <li>Consider an Associate Degree in software engineering/CompSci</li>
-                            </ul>
-                        </div>
-                    </aside>
+            )}
+            {full && (
+                <div className="personal-goals">
+                    <h2>What I’d like to do next</h2>
+                    <p>Open-source more of Inferris, ship Pulsacod’s uptime and session tracking,
+                        and strengthen my foundation in C++ and algorithms. Longer term,
+                        I’m considering an Associate Degree in software engineering or computer science.</p>
                 </div>
-                <div className="certificates mt-5 pt-4">
-                    <div className="row g-4 g-lg-5">
-                        <div className="col-lg-5">
-                            <p className="eyebrow mb-2">Learning & credentials</p>
-                            <h3>Certificates</h3>
-                            <p className="section-description">Completed coursework and professional certification.</p>
-                        </div>
-                        <div className="col-lg-7">
-                            <h4 className="h6 certificate-label">Professional certificate</h4>
-                            <ProfessionalCertificates/>
-                            <details className="course-details mt-4">
-                                <summary>Individual course certificates</summary>
-                                <div className="pt-3"><Certificates/></div>
-                            </details>
-                        </div>
-                    </div>
-                </div>
+            )}
+            <div className="credentials">
+                <h2>Learning</h2>
+                <ProfessionalCertificates/>
+                <details className="course-details">
+                    <summary>Individual course certificates</summary>
+                    <div className="course-list"><Certificates/></div>
+                </details>
             </div>
         </section>
     );
 }
-
 export default AboutPreviewSection;
