@@ -15,6 +15,12 @@ const projects: Project[] = [
         url: "https://github.com/inferris-com/inferris-api"
     },
     {
+        name: "Inferris Plugins", kind: "Minecraft network systems",
+        description: "Core plugins for Paper and Velocity that track player connections and server transfers, report server performance, enforce lockdowns, and moderate in-game chat. Shared Java services integrate the plugins with the Inferris API, while Redis events trigger live ban enforcement and notify staff of new reports.",
+        tools: "Java, Gradle, OpenAPI, Inferris API",
+        url: "https://github.com/inferris-com/plugins"
+    },
+    {
         name: "Time Tools", kind: "A small, useful thing",
         description: "A Java Swing desktop tool for generating and converting Unix timestamps. Sometimes I just want to make an everyday task easier.",
         tools: "Java, Swing", url: "https://github.com/Refrizor/timetools-gui"
