@@ -11,7 +11,7 @@ function RootLayout() {
     }, [pathname]);
 
     return (
-        <div className="root-layout">
+        <div id="top" className="root-layout">
             <Header/>
             <main id="main-content" className="site-main" tabIndex={-1}>
                 <Outlet/>

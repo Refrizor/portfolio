@@ -1,0 +1,73 @@
+.introduction { max-width: 660px; padding-block: 3.75rem 4.75rem; }
+.introduction h1 { margin-bottom: 1.6rem; }
+.introduction h1 em { color: var(--accent); font-weight: inherit; }
+.intro-copy { color: var(--body-copy); font-size: 1.12rem; line-height: 1.8; }
+.intro-copy p { margin-bottom: 1rem; }
+.intro-links { display: flex; gap: 1.5rem; margin: 1.65rem 0 0; font-size: .95rem; }
+.work-section > h2 { margin-bottom: 2.25rem; }
+.project { color: var(--body-copy); }
+.project h3 { color: var(--ink); font-size: 1.3rem; line-height: 1.35; margin-bottom: .4rem; }
+.project-heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem 1.25rem; }
+.project-context { color: var(--muted); font-size: .83rem; line-height: 1.5; }
+.project--featured { padding-bottom: 2.5rem; }
+.project-intro { margin: .5rem 0 1.5rem; }
+.project-writeup { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 3.5rem; }
+.project-writeup p { margin-bottom: 1rem; }
+.project-tools { color: var(--muted); font-size: .85rem; line-height: 1.7; }
+.project-writeup .project-tools { margin: 1.5rem 0 .65rem; }
+.code-link { font-size: .9rem; }
+.engineering-notes { align-self: start; border-top: 2px solid var(--accent); padding-top: 1rem; font-size: .9rem; line-height: 1.7; }
+.engineering-notes h4 { margin: 0 0 1rem; color: var(--accent-deep); font-family: Georgia, "Times New Roman", serif; font-size: 1.15rem; font-weight: 400; font-style: italic; letter-spacing: 0; }
+.engineering-notes ul { margin: 0; padding-left: 1rem; }
+.engineering-notes li + li { margin-top: .8rem; }
+.project--small { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr); gap: 3rem; border-top: 1px solid var(--line); padding-block: 2rem; }
+.project--small p { margin-bottom: .75rem; }
+.project--small h3 { font-family: Georgia, "Times New Roman", serif; font-size: 1.4rem; font-weight: 400; }
+.project-title-link { color: var(--ink); text-decoration-color: var(--line); }
+.project-title-link span { display: inline-block; color: var(--muted); font-family: sans-serif; font-size: .85rem; vertical-align: middle; }
+.project-title-link:hover, .project-title-link:focus-visible { color: var(--accent-deep); text-decoration-color: currentColor; }
+.project-title-link:hover span, .project-title-link:focus-visible span { color: inherit; }
+.source-note { color: var(--muted); font-size: .85rem; margin: 1rem 0 0; }
+.tools-section { margin-top: 1.75rem; }
+.tools-disclosure summary, .course-details summary { color: var(--accent-deep); cursor: pointer; font-size: .9rem; padding-block: .6rem; }
+.tools-disclosure summary:hover, .course-details summary:hover { text-decoration: underline; text-underline-offset: .22em; }
+.tools-intro { max-width: 660px; margin: 1.5rem 0; color: var(--muted); }
+.tools-list { margin-bottom: 0; font-size: .9rem; }
+.tools-list > div { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 1.5rem; padding-block: .55rem; }
+.tools-list dt { font-weight: 500; color: var(--ink); }
+.tools-list dd { margin: 0; color: var(--muted); }
+.about-section { margin-block: 5rem; padding-top: 3.5rem; border-top: 1px solid var(--line); }
+.about-section > h2, .about-section > h1 { margin-bottom: 1.75rem; }
+.about-copy { max-width: 680px; color: var(--body-copy); }
+.about-copy p { margin-bottom: 1.25rem; }
+.about-section--full { margin-top: 2.75rem; border-top: 0; padding-top: 0; }
+.about-section--full > h1 { font-size: clamp(2.3rem, 5vw, 3rem); }
+.personal-goals { max-width: 680px; margin-top: 3rem; color: var(--body-copy); }
+.personal-goals h2 { margin-bottom: 1.25rem; }
+.credentials { max-width: 680px; margin-top: 3rem; }
+.credentials h2 { font-family: inherit; font-size: 1rem; font-weight: 600; letter-spacing: 0; margin-bottom: 1rem; }
+.certificate-list { --bs-list-group-bg: transparent; --bs-list-group-border-color: var(--line); border-radius: 0; }
+.certificate-list .list-group-item { padding: 0; color: var(--body-copy); font-size: .9rem; border: 0; text-decoration: none; }
+.certificate-list .list-group-item:hover { color: var(--accent-deep); }
+.certificate-title { text-decoration: underline; text-underline-offset: .22em; }
+.certificate-meta { color: var(--muted); font-size: .8rem; margin-top: .3rem; }
+.course-details { margin-top: 1.25rem; }
+.course-list { padding-top: 1.25rem; }
+.course-list .certificate-list { max-height: 400px; overflow-y: auto; }
+.course-list .list-group-item { padding-block: .75rem; }
+
+@media (max-width: 700px) {
+    .project-writeup { grid-template-columns: 1fr; gap: 1.75rem; }
+    .engineering-notes { max-width: 600px; }
+    .project--small { grid-template-columns: 1fr; gap: .5rem; }
+    .project--small .project-context { margin-bottom: .5rem; }
+    .tools-list > div { grid-template-columns: 1fr; gap: .15rem; }
+}
+
+@media (max-width: 480px) {
+    .introduction { padding-block: 2.25rem 3rem; }
+    .intro-copy { font-size: 1.05rem; }
+    .project--featured { padding-bottom: 2rem; }
+    .about-section { margin-block: 3rem; padding-top: 2.5rem; }
+    .about-section--full { padding-top: 0; margin-top: 1.5rem; }
+}

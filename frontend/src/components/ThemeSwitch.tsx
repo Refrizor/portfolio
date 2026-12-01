@@ -1,3 +1,4 @@
+import "./ThemeSwitch.css";
 import {useEffect, useRef, useState} from 'react';
 import {FontAwesomeIcon} from '@fortawesome/react-fontawesome';
 import {faCheck, faDesktop, faMoon, faSun} from '@fortawesome/free-solid-svg-icons';

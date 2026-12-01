@@ -1,3 +1,4 @@
+import "../features/home/home.css";
 import Page from "../components/Page.tsx";
 import AboutPreviewSection from "../features/home/AboutPreviewSection.tsx";
 

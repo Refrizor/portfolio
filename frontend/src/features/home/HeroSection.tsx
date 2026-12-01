@@ -1,7 +1,7 @@
 function HeroSection() {
     return (
         <section className="introduction" aria-labelledby="intro-title">
-            <h1 id="intro-title">Hi, I’m Devin.</h1>
+            <h1 id="intro-title">Hi, I’m <em>Devin.</em></h1>
             <div className="intro-copy">
                 <p>I’m a software developer with a soft spot for backend engineering.
                     Give me a database schema, an API to untangle, or a small problem

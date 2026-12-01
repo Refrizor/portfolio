@@ -11,6 +11,7 @@ function Footer() {
                 <div>
                     <a href="https://github.com/Refrizor" target="_blank" rel="noopener noreferrer">GitHub</a>
                     <a href="https://www.linkedin.com/in/dev-collins" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
                 </div>
             </div>
         </footer>

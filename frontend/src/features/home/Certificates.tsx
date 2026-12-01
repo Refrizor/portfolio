@@ -139,7 +139,7 @@ export function ProfessionalCertificates() {
                         rel="noopener noreferrer"
                         className="list-group-item"
                     >
-                        {certificate.title}
+                        <span className="certificate-title">{certificate.title}</span>
                         <div className="certificate-meta">
                             {certificate.completionDate} — {certificate.issuer}
                         </div>
@@ -172,7 +172,7 @@ export function Certificates() {
                         rel="noopener noreferrer"
                         className="list-group-item"
                     >
-                        {certificate.title}
+                        <span className="certificate-title">{certificate.title}</span>
                         <div className="certificate-meta">
                             {certificate.completionDate} — {certificate.issuer}
                         </div>
