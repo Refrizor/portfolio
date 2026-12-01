@@ -12,9 +12,9 @@ function Page({title, description, children}: PageProps) {
         <>
             <PageHelmet title={title} content={description}/>
 
-            <main className="page">
+            <div className="page">
                 {children}
-            </main>
+            </div>
         </>
     );
 }

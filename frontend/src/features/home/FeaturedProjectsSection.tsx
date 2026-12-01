@@ -28,7 +28,7 @@ function FeaturedProjectsSection() {
     return (
         <section id="projects" className="content-section">
             <div className="container">
-                <div className="section-heading mb-4 mb-lg-5">r
+                <div className="section-heading mb-4 mb-lg-5">
                     <p className="eyebrow mb-2">Selected work</p>
                     <h2>Things I’m building</h2>
                     <p>Some are finished, some are still taking shape. All have taught me something.</p>

@@ -1,7 +1,7 @@
 function HeroSection() {
     return (
         <section className="hero-section">
-            <div className="container py-5">
+            <div className="container">
                 <div className="row align-items-center g-4 g-lg-5">
                     <div className="col-lg-8">
                         <p className="eyebrow mb-3">Full-stack software developer</p>
@@ -15,10 +15,10 @@ function HeroSection() {
                     </div>
                     <div className="col-lg-4">
                         <div className="hero-note">
-                            <p className="eyebrow mb-3">On my desk lately</p>
+                            <p className="eyebrow mb-3">Recently</p>
                             <h2 className="hero-note__title mb-3">Inferris API</h2>
-                            <p>A work-in-progress backend connecting identity, moderation, and server operations for the Inferris network. It’s where I get to think through some of my favorite engineering problems.</p>
-                            <a href="#inferris-api" className="hero-note__link">A closer look <span aria-hidden="true">↗</span></a>
+                            <p>A backend connecting identity, moderation, and server operations for the Inferris network. It’s where I get to think through some of my favorite engineering problems.</p>
+                            <a href="#inferris-api" className="hero-note__link">Read about my work <span aria-hidden="true">↗</span></a>
                         </div>
                     </div>
                 </div>
